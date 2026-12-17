@@ -47,7 +47,7 @@
   h1 {
     font-family: var(--head);
     font-weight: 800;
-    font-size: clamp(2.6rem, 9vw, 4.6rem);
+    font-size: clamp(1.9rem, 6vw, 2.6rem);
     line-height: 1;
     letter-spacing: -0.03em;
     margin: 0 0 0.9rem;
@@ -63,17 +63,6 @@
   .facts strong { color: var(--ink); font-weight: 600; }
   .links { display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; margin: 0; padding: 0; list-style: none; }
   .links a { font-weight: 600; }
-  .cv-link {
-    display: inline-block;
-    margin-top: 1.4rem;
-    padding: 0.55rem 1.1rem;
-    background: var(--accent);
-    color: var(--bg);
-    font-weight: 600;
-    text-decoration: none;
-    border-radius: 4px;
-  }
-  .cv-link:hover { opacity: 0.88; }
 
   h2 {
     font-family: var(--head);
@@ -99,7 +88,7 @@
 
   footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
 
-  @media print { body { background: #fff; color: #000; } .cv-link { display: none; } }
+  @media print { body { background: #fff; color: #000; } }
 </style>
 </head>
 <body>
@@ -117,8 +106,6 @@
       <li><a href="https://github.com/Nipunikadev" target="_blank" rel="noopener">GitHub</a></li>
       <li><a href="mailto:nipunika.bak@gmail.com">nipunika.bak@gmail.com</a></li>
     </ul>
-    <!-- Upload your CV PDF to the repo with this exact file name, or change the link below -->
-    <a class="cv-link" href="Kalani_Wickramapala_CV.pdf" download>Download CV (PDF)</a>
   </header>
 
   <main>
